@@ -1,4 +1,4 @@
-# AI Programming Foundations Project: Titanic Data Workflow
+# Analysing Survival with Bootstrapping
 
 This project is a reproducible data pipeline and workflow in a notebook that loads, cleans, explores and visualizes passenger data from the Titanic tragidy. 
 
